@@ -72,8 +72,8 @@ I'm a **final-year BS Data Science student** at the **University of Poonch Rawal
 <!-- AUTO:LATEST:START -->
 | Repository | Language | ⭐ | Last updated |
 |---|---|---|---|
-| [automl-ai-agent](https://github.com/sardarmuneeb275/automl-ai-agent) | Python | 1 | 2027-01-01 |
 | [customer-churn-prediction-analytics](https://github.com/sardarmuneeb275/customer-churn-prediction-analytics) | HTML | 1 | 2027-01-01 |
+| [automl-ai-agent](https://github.com/sardarmuneeb275/automl-ai-agent) | Python | 1 | 2027-01-01 |
 | [resume-matcher-ai](https://github.com/sardarmuneeb275/resume-matcher-ai) | Python | 0 | 2026-12-31 |
 | [urbannest-data-quality-audit](https://github.com/sardarmuneeb275/urbannest-data-quality-audit) | Python | 1 | 2026-12-09 |
 | [Data-Science-Portfolio](https://github.com/sardarmuneeb275/Data-Science-Portfolio) | — | 0 | 2026-06-02 |
