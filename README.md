@@ -72,15 +72,15 @@ I'm a **final-year BS Data Science student** at the **University of Poonch Rawal
 <!-- AUTO:LATEST:START -->
 | Repository | Language | ⭐ | Last updated |
 |---|---|---|---|
-| [resume-matcher-ai](https://github.com/sardarmuneeb275/resume-matcher-ai) | Python | 0 | 2026-12-30 |
+| [resume-matcher-ai](https://github.com/sardarmuneeb275/resume-matcher-ai) | Python | 0 | 2026-12-31 |
 | [automl-ai-agent](https://github.com/sardarmuneeb275/automl-ai-agent) | Python | 1 | 2026-12-11 |
 | [customer-churn-prediction-analytics](https://github.com/sardarmuneeb275/customer-churn-prediction-analytics) | HTML | 1 | 2026-12-11 |
-| [urbannest-data-quality-audit](https://github.com/sardarmuneeb275/urbannest-data-quality-audit) | Python | 1 | 2026-12-06 |
-| [facial-emotion-recognition](https://github.com/sardarmuneeb275/facial-emotion-recognition) | Jupyter Notebook | 0 | 2025-06-16 |
+| [urbannest-data-quality-audit](https://github.com/sardarmuneeb275/urbannest-data-quality-audit) | Python | 1 | 2026-12-09 |
+| [Data-Science-Portfolio](https://github.com/sardarmuneeb275/Data-Science-Portfolio) | — | 0 | 2026-06-02 |
 <!-- AUTO:LATEST:END -->
 
 <!-- AUTO:STATS:START -->
-<sub>📦 15 public repositories · ⭐ 5 total stars · 🤖 This section updates itself daily via GitHub Actions</sub>
+<sub>📦 15 public repositories · ⭐ 5 total stars · 👥 1 followers · 🤖 This section updates itself daily via GitHub Actions</sub>
 <!-- AUTO:STATS:END -->
 
 ---
