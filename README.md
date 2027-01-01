@@ -32,7 +32,7 @@ I'm a **final-year BS Data Science student** at the **University of Poonch Rawal
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**AutoML AI Agent**](https://github.com/sardarmuneeb275/automl-ai-agent) | Plans and runs ML tasks automatically — classification, regression, clustering, and ANN/text — with a Streamlit interface and SQLite run history. No paid API key needed. | Python · scikit-learn · Streamlit · SQLite |
+| [**AutoML AI Agent**](https://github.com/sardarmuneeb275/automl-ai-agent) · [🚀 Live Demo](https://automl-ai-agent-muneeb.streamlit.app) | Plans and runs ML tasks automatically — classification, regression, clustering, and ANN/text — with a Streamlit interface and SQLite run history. No paid API key needed. | Python · scikit-learn · Streamlit · SQLite |
 | [**Customer Churn Prediction & Analytics**](https://github.com/sardarmuneeb275/customer-churn-prediction-analytics) | Churn model on the real IBM Telco dataset (7,043 customers): **ROC-AUC 0.8416**, 528 high-risk customers worth **$44,266/month** at risk, Plotly dashboard, and an import-ready Power BI pack. | Python · scikit-learn · Plotly · Power BI |
 | [**Resume Matcher AI**](https://github.com/sardarmuneeb275/resume-matcher-ai) | Matches resumes against job descriptions with TF-IDF and cosine similarity; built during the Placement.pk Applied AI & ML internship with 36 passing tests. | Python · scikit-learn · TF-IDF |
 | [**UrbanNest Data Quality Audit**](https://github.com/sardarmuneeb275/urbannest-data-quality-audit) | End-to-end data quality audit — profiling, issue detection, and cleaning recommendations for a real-estate dataset. | Python · Pandas · Data Quality |
