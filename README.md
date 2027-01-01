@@ -1,140 +1,115 @@
-# 👋 Hi, I'm Muhammad Muneeb ul Hassan
+# Hi, I'm Muhammad Muneeb ul Hassan 👋
 
-### 💻 Data Scientist | 🤖 AI & Machine Learning Enthusiast | 📊 Data Analytics
+### Data Science & AI Intern | Python · Machine Learning · Power BI
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Data+Science+%7C+Machine+Learning;Deep+Learning+%7C+Generative+AI;Turning+Data+into+Intelligence" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Final-year+BS+Data+Science+student;Python+%7C+Machine+Learning+%7C+SQL;Building+AutoML+and+churn+prediction+systems;Turning+data+into+decisions" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <a href="https://sardarmuneeb275.github.io"><img src="https://img.shields.io/badge/Portfolio-sardarmuneeb275.github.io-36BCF7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/muneeb-ul-hassan-22845027b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:muneebulhassan775@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=sardarmuneeb275&style=for-the-badge&color=36BCF7" alt="Profile views" />
 </p>
 
 ---
 
-## 🌟 About Me
+## About Me
 
-Hi! I'm **Muhammad Muneeb ul Hassan**, a passionate Data Science student who loves exploring data, developing intelligent systems, and solving real-world problems using technology.
+I'm a **final-year BS Data Science student** at the **University of Poonch Rawalakot** (graduating **October 2027**) who builds practical, end-to-end Data Science and AI projects — from data cleaning and modelling to dashboards and deployed demos I can run, modify, and explain.
 
-- 🎓 Pursuing BS in Data Science at **University of Poonch Rawalakot**.
-- 💼 Completed a 6-month Data Science Internship at **AJK IT Excellence Center, Rawalakot**.
-- 🐍 Experienced in Python, SQL, Pandas, and NumPy.
-- 🤖 Interested in Artificial Intelligence, Machine Learning, and Deep Learning.
-- 🧠 Exploring Generative AI, Large Language Models (LLMs), and intelligent applications.
-- 📊 Interested in Data Analytics, Business Intelligence, and Data Visualization.
-- 🚀 Always learning, experimenting, and building innovative projects.
-
----
-
-## 🛠️ My Tech Stack
-
-### 💻 Programming Languages & Data Analysis
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,mysql" />
-</p>
-
-### 🤖 AI, Machine Learning & Deep Learning
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=tensorflow,keras,sklearn,pytorch" />
-</p>
-
-### 📊 Data Visualization & Analytics
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=matplotlib" />
-</p>
-
-**Additional Tools & Technologies:**
-
-- Pandas & NumPy
-- Power BI & Tableau
-- Seaborn
-- Generative AI & LLMs
-- Jupyter Notebook
-- Git & GitHub
+- 🎓 BS Data Science, University of Poonch Rawalakot — final year, graduating October 2027
+- 💼 Completed a **6-month Data Science internship** at AJK IT Excellence Center, Rawalakot (Power BI, ML in Python)
+- 🤖 Currently in the **Applied AI & ML virtual internship at Placement.pk**
+- 🐍 I work mainly with **Python, SQL, Pandas, scikit-learn, TensorFlow, Streamlit, and Power BI**
+- 🔭 Interested in Machine Learning, Deep Learning, data analytics, and intelligent automation
+- 📬 **Open to paid Data Science / AI internships** — remote, or on-site in Islamabad / Rawalpindi
 
 ---
 
 ## 🚀 Featured Projects
 
-### 01. 🧠 Facial Emotion Recognition
+| Project | What it does | Stack |
+|---|---|---|
+| [**AutoML AI Agent**](https://github.com/sardarmuneeb275/automl-ai-agent) | Plans and runs ML tasks automatically — classification, regression, clustering, and ANN/text — with a Streamlit interface and SQLite run history. No paid API key needed. | Python · scikit-learn · Streamlit · SQLite |
+| [**Customer Churn Prediction & Analytics**](https://github.com/sardarmuneeb275/customer-churn-prediction-analytics) | Churn model on the real IBM Telco dataset (7,043 customers): **ROC-AUC 0.8416**, 528 high-risk customers worth **$44,266/month** at risk, Plotly dashboard, and an import-ready Power BI pack. | Python · scikit-learn · Plotly · Power BI |
+| [**Resume Matcher AI**](https://github.com/sardarmuneeb275/resume-matcher-ai) | Matches resumes against job descriptions with TF-IDF and cosine similarity; built during the Placement.pk Applied AI & ML internship with 36 passing tests. | Python · scikit-learn · TF-IDF |
+| [**UrbanNest Data Quality Audit**](https://github.com/sardarmuneeb275/urbannest-data-quality-audit) | End-to-end data quality audit — profiling, issue detection, and cleaning recommendations for a real-estate dataset. | Python · Pandas · Data Quality |
+| [**Facial Emotion Recognition**](https://github.com/sardarmuneeb275/facial-emotion-recognition) | CNN image classification that recognises human facial emotions. | Python · TensorFlow · CNN |
 
-An AI-powered image classification project that recognizes human facial emotions using deep learning and TensorFlow.
-
-**Technologies:** Python, TensorFlow, Deep Learning, CNN, Image Classification.
-
-🔗 [View Project](https://github.com/sardarmuneeb275/facial-emotion-recognition)
-
-### 02. 📈 Tesla & GameStop Stock Analysis
-
-A Python-based financial data analysis project focused on extracting, analyzing, and visualizing historical stock market data for Tesla (TSLA) and GameStop (GME).
-
-**Technologies:** Python, Pandas, yfinance, BeautifulSoup, Data Visualization.
-
-🔗 [View Project](https://github.com/sardarmuneeb275/tesla-gamestop-stock-analysis)
-
-### 03. 💬 Chatboard BMS
-
-A chatbot application developed as part of a Business Management System project.
-
-**Technologies:** Python, Jupyter Notebook.
-
-🔗 [View Project](https://github.com/sardarmuneeb275/Chatboard-BMS)
-
-### 04. 📊 Data Science Portfolio
-
-A collection of projects covering Data Science, Machine Learning, Deep Learning, Artificial Intelligence, automation, and Data Visualization.
-
-🔗 [Explore Portfolio](https://github.com/sardarmuneeb275/Data-Science-Portfolio)
+🌐 Full portfolio with live demos and details: **[sardarmuneeb275.github.io](https://sardarmuneeb275.github.io)**
 
 ---
 
-## 📜 Certifications & Professional Experience
+## 🛠️ Tech Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,mysql,tensorflow,pytorch,sklearn,git,github,vscode" alt="Tech stack icons" />
+</p>
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat&logo=plotly&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat&logo=python&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
+
+---
+
+## 📜 Certifications & Experience
 
 - 🎓 **Machine Learning Specialization** — DeepLearning.AI
 - 📊 **Google Advanced Data Analytics Certificate** — Google
-- 💼 **Data Science Internship (6 Months)** — AJK IT Excellence Center, Rawalakot
+- 💼 **Data Science Intern (6 months)** — AJK IT Excellence Center, Rawalakot
+- 🤖 **Applied AI & ML Intern** — Placement.pk (virtual)
 
 ---
 
-## 📊 My GitHub Statistics
+## 🔄 Latest Activity
+
+<!-- AUTO:LATEST:START -->
+| Repository | Language | ⭐ | Last updated |
+|---|---|---|---|
+| [resume-matcher-ai](https://github.com/sardarmuneeb275/resume-matcher-ai) | Python | 0 | 2026-12-30 |
+| [automl-ai-agent](https://github.com/sardarmuneeb275/automl-ai-agent) | Python | 1 | 2026-12-11 |
+| [customer-churn-prediction-analytics](https://github.com/sardarmuneeb275/customer-churn-prediction-analytics) | HTML | 1 | 2026-12-11 |
+| [urbannest-data-quality-audit](https://github.com/sardarmuneeb275/urbannest-data-quality-audit) | Python | 1 | 2026-12-06 |
+| [facial-emotion-recognition](https://github.com/sardarmuneeb275/facial-emotion-recognition) | Jupyter Notebook | 0 | 2025-06-16 |
+<!-- AUTO:LATEST:END -->
+
+<!-- AUTO:STATS:START -->
+<sub>📦 15 public repositories · ⭐ 5 total stars · 🤖 This section updates itself daily via GitHub Actions</sub>
+<!-- AUTO:STATS:END -->
+
+---
+
+## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=sardarmuneeb275&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sardarmuneeb275&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=sardarmuneeb275&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub stats" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sardarmuneeb275&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=sardarmuneeb275&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=sardarmuneeb275&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sardarmuneeb275/sardar-muneeb/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sardarmuneeb275/sardar-muneeb/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/sardarmuneeb275/sardar-muneeb/output/github-contribution-grid-snake.svg" />
+  </picture>
 </p>
 
 ---
 
-## 🐍 Contribution Activity
+### 💡 *"Turning curiosity into code, and data into intelligence."*
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sardarmuneeb275/sardarmuneeb275/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" />
-</p>
-
----
-
-## 🤝 Connect With Me
-
-<p align="left">
-  <a href="https://github.com/sardarmuneeb275">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/muneeb-ul-hassan-22845027b/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
-
----
-
-### 💡 My Philosophy
-
-**"Turning curiosity into code, and data into intelligence."**
-
-🌱 Keep Learning | 🚀 Keep Building | 💡 Keep Innovating
-
-<p align="center">
+  🌱 Keep Learning &nbsp;|&nbsp; 🚀 Keep Building &nbsp;|&nbsp; 💡 Keep Innovating
+  <br /><br />
   Thanks for visiting my GitHub profile! ⭐
 </p>
